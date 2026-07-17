@@ -1,0 +1,21 @@
+{
+  "name": "@studio/speech",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/packages/speech/src/index.js",
+  "types": "./dist/packages/speech/src/index.d.ts",
+  "exports": {
+    ".": "./dist/packages/speech/src/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@studio/config": "*",
+    "@studio/shared": "*"
+  }
+}

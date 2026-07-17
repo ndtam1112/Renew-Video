@@ -1,0 +1,19 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/config" },
+    { "path": "./packages/shared" },
+    { "path": "./packages/ai" },
+    { "path": "./packages/database" },
+    { "path": "./packages/ffmpeg" },
+    { "path": "./packages/subtitle" },
+    { "path": "./packages/tts" },
+    { "path": "./packages/video-analysis" },
+    { "path": "./packages/renderer" },
+    { "path": "./packages/speech" },
+    { "path": "./packages/ui" },
+    { "path": "./apps/server" },
+    { "path": "./apps/worker" },
+    { "path": "./apps/web" }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "@studio/video-analysis",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/packages/video-analysis/src/index.js",
+  "types": "./dist/packages/video-analysis/src/index.d.ts",
+  "exports": {
+    ".": "./dist/packages/video-analysis/src/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@studio/ai": "*",
+    "@studio/config": "*",
+    "@studio/ffmpeg": "*",
+    "@studio/shared": "*",
+    "zod": "^4.0.14"
+  }
+}

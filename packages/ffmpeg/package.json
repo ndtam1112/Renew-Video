@@ -1,0 +1,17 @@
+{
+  "name": "@studio/ffmpeg",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/packages/ffmpeg/src/index.js",
+  "types": "./dist/packages/ffmpeg/src/index.d.ts",
+  "exports": {
+    ".": "./dist/packages/ffmpeg/src/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  }
+}

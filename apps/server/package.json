@@ -1,0 +1,31 @@
+{
+  "name": "@studio/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/apps/server/src/index.js",
+  "types": "./dist/apps/server/src/index.d.ts",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.1.0",
+    "@fastify/multipart": "^10.1.0",
+    "@studio/ai": "*",
+    "@studio/config": "*",
+    "@studio/database": "*",
+    "@studio/ffmpeg": "*",
+    "@studio/shared": "*",
+    "@studio/subtitle": "*",
+    "@studio/tts": "*",
+    "@studio/video-analysis": "*",
+    "fastify": "^5.4.0",
+    "zod": "^4.0.14"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.5"
+  }
+}
